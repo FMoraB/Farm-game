@@ -1,0 +1,5 @@
+@layer base{
+    :root{
+        --cls-brown: hsl(32, 41%, 37%);
+    }
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 695.8 124.51">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-2 {
+        fill: #4c2e18;
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-4 {
+        fill: #b69277;
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="341.02" y1="4.5" x2="341.02" y2="110.44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d1b18f"/>
+      <stop offset=".71" stop-color="#cfaf8d"/>
+      <stop offset=".97" stop-color="#c9a889"/>
+      <stop offset="1" stop-color="#c8a789"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0" y1="51.17" x2="127.09" y2="51.17" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#866138"/>
+      <stop offset=".82" stop-color="#845f36"/>
+      <stop offset="1" stop-color="#815c34"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="546.47" y1="66.52" x2="695.8" y2="66.52" xlink:href="#linear-gradient-2"/>
+  </defs>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <rect class="cls-2" x="22.95" y="8.54" width="636.14" height="115.97" rx="8.27" ry="8.27"/>
+      <rect class="cls-5" x="22.95" width="636.14" height="115.97" rx="8.27" ry="8.27"/>
+      <polygon class="cls-1" points="5.3 8.54 127.09 26.48 0 26.48 38.13 66.52 8.47 93.8 5.3 8.54"/>
+      <polygon class="cls-3" points="695.8 33.26 546.47 41.8 659.79 54.71 621.14 78.01 672.5 99.79 695.8 33.26"/>
+      <polygon class="cls-4" points="72.03 95.02 260.78 95.02 131.4 104.55 40.46 95.02 72.03 95.02"/>
+      <polygon class="cls-4" points="510.76 8.54 627.97 8.54 547.63 12.36 491.16 8.54 510.76 8.54"/>
+    </g>
+  </g>
+</svg>

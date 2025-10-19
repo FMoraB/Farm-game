@@ -1,0 +1,15 @@
+.principal-color-fondo{
+    background-color: var(--cls-brown);
+}
+
+.fondo-fantasma{
+    content: '';
+    width: 40rem;
+    height: 40rem;
+    margin: 1rem;
+    background: url('../../img/fantasma.svg') no-repeat center/contain;
+}
+
+.principal-alineado{
+    justify-items: center;
+}
