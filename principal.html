@@ -4,33 +4,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Págia inicio</title>
+    <title>Index</title>
+    <!-- Import style.css -->
     <link rel="stylesheet" href="./css/style.css">
+    <!-- Import Vue.js -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 </head>
 
-<body  class="principal-color-fondo">
-    <!-- Título inicial -->
-    <div class="principal-alineado">
-        <div>
-            <div class="fondo-fantasma"></div>
-            <h1>WELCOME</h1>
-        </div>
-        <!-- Características generales botones -->
-        <div>
-            <!-- botones y tamaño -->
-            <div>
-                <a href="">PLAY</a>
-            </div>
+<body>
+    <div id="app">
 
-            <div>
-                <a href="">SETTINGS</a>
-                <a href="">LOG OUT</a>
-            </div>
+        <!-- register component -->
+        <register :users="users" :new-user="newUser" @register-user="registerUser" @find-gmail="findGmail"></register>
+        <!-- log component -->
+        <log :users="users" :logged-in-user="loggedInUser" :current-user="currentUser" @find-user="findUser"
+            @valid-user="validUser" @show-current-user="showCurrentUser" @log-in="logIn" @log-out="logOut"></log>
 
-        </div>
+
     </div>
 </body>
 
+<script src="./js/main.js"></script>
+<script src="./js/register.js"></script>
+<script src="./js/log.js"></script>
 
+<script>
+    const mountedApp = app.mount('#app');
+</script>
 
 </html>

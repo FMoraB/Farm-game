@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 183.83 150.18">
+  <defs>
+    <style>
+      .cls-1 {
+        opacity: .85;
+      }
+
+      .cls-2 {
+        fill: #d9d9d8;
+      }
+
+      .cls-3 {
+        mask: url(#mask-1);
+      }
+
+      .cls-4 {
+        fill: #717070;
+      }
+
+      .cls-5 {
+        fill: #535454;
+      }
+
+      .cls-6 {
+        mask: url(#mask);
+      }
+
+      .cls-7 {
+        mask: url(#mask-2);
+      }
+
+      .cls-8 {
+        fill: #33281f;
+      }
+
+      .cls-9 {
+        fill: #fff4ea;
+      }
+    </style>
+    <mask id="mask" x="4.7" y="-74.1" width="172.88" height="180.67" maskUnits="userSpaceOnUse">
+      <g id="mask0_122_192" data-name="mask0 122 192">
+        <rect class="cls-2" x="4.7" y="-74.1" width="172.88" height="128.24"/>
+      </g>
+    </mask>
+    <mask id="mask-1" x="19.4" y="50.29" width="17.05" height="22.67" maskUnits="userSpaceOnUse">
+      <g id="mask1_122_192-2" data-name="mask1 122 192">
+        <rect class="cls-2" x="19.4" y="54.14" width="17.05" height="18.82"/>
+      </g>
+    </mask>
+    <mask id="mask-2" x="143.81" y="50.29" width="17.05" height="22.67" maskUnits="userSpaceOnUse">
+      <g id="mask1_122_192-3" data-name="mask1 122 192">
+        <rect class="cls-2" x="143.81" y="54.14" width="17.05" height="18.82"/>
+      </g>
+    </mask>
+  </defs>
+  <g>
+    <g id="mask1_122_192" data-name="mask1 122 192">
+      <rect class="cls-2" x="19.4" y="54.14" width="17.05" height="18.82"/>
+    </g>
+    <path class="cls-4" d="M0,54.14h183.83v60.99H0v-60.99Z"/>
+    <rect class="cls-5" x="7.64" y="60.61" width="168.76" height="48.24"/>
+    <g class="cls-6">
+      <g>
+        <path class="cls-9" d="M143.19,54.36c0,13.84-5.49,27.11-15.27,36.9-9.78,9.79-23.04,15.3-36.88,15.31-13.83.01-27.11-5.47-36.9-15.24-9.8-9.77-15.31-23.04-15.34-36.88-.03-13.84,5.44-27.12,15.2-36.93,9.76-9.81,23.01-15.34,36.85-15.38,13.83-.04,27.12,5.42,36.93,15.17,9.81,9.75,15.36,23.01,15.41,36.85l-52.19.19h52.19Z"/>
+        <circle class="cls-8" cx="67.62" cy="35.31" r="6.47"/>
+        <circle class="cls-8" cx="113.49" cy="35.31" r="6.47"/>
+        <path class="cls-8" d="M98.2,44.14c0,3.57-2.9,6.47-6.47,6.47s-6.47-2.9-6.47-6.47,2.9,0,6.47,0,6.47-3.57,6.47,0Z"/>
+      </g>
+    </g>
+    <g class="cls-3">
+      <ellipse class="cls-9" cx="27.93" cy="61.62" rx="8.53" ry="11.34"/>
+    </g>
+    <g class="cls-7">
+      <ellipse class="cls-9" cx="152.33" cy="61.62" rx="8.53" ry="11.34"/>
+    </g>
+  </g>
+  <g class="cls-1">
+    <path class="cls-9" d="M68.83,134.76c-5.92-4.44-16.27-14.26-20.13-19.63h80.52c-2.52,4.7-6.44,16-2.01,19.63,5.54,4.53,28.69,3.52,24.66,6.54-4.03,3.02-25.67,6.04-40.26,6.04-22.29,0-34.73-6.54-42.78-12.58Z"/>
+  </g>
+</svg>

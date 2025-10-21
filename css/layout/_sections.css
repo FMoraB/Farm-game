@@ -1,8 +1,8 @@
-.principal-color-fondo{
+.principal-color-fondo {
     background-color: var(--cls-brown);
 }
 
-.fondo-fantasma{
+.fondo-fantasma {
     content: '';
     width: 40rem;
     height: 40rem;
@@ -10,6 +10,44 @@
     background: url('../../img/fantasma.svg') no-repeat center/contain;
 }
 
-.principal-alineado{
+.principal-alineado {
     justify-items: center;
+}
+
+.login-section {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+    content: '';
+    width: 40rem;
+    height: 40rem;
+    background: url('../../img/fondo-login.svg') no-repeat center/contain;
+}
+
+.ghost{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 3rem;
+    color: white;
+    content: '';
+    background: url('../../img/fantasma-logo-08.svg')no-repeat center/contain;
+}
+
+.login-options {
+    gap: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.login-bg {
+    align-content: center;
+    justify-items: center;
+    padding-block: 2rem;
+    max-width: 100%;
+    height: 100%;
+    background-color: var(--cls-brown);
 }
