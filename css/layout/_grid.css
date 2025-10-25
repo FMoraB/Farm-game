@@ -1,0 +1,19 @@
+.top-options{
+    display: flex;
+    position: top;
+    justify-content: space-between;
+    padding: 15px;
+    height: 10rem;
+}
+
+.button-container{
+    display: flex;
+    gap: 3rem;
+    justify-content: space-between;
+    height: fit-content;
+}
+
+.icon-size{
+    width: 8rem;
+    height: 8rem;
+}

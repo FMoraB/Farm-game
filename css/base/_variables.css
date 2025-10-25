@@ -1,5 +1,6 @@
 @layer base{
     :root{
         --cls-brown: hsl(32, 41%, 37%);
+        --clr-expBG: hsl(136, 27%, 22%);
     }
 }

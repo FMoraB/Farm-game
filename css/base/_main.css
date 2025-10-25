@@ -1,0 +1,11 @@
+.ground-style{
+    height: 7rem;
+    width: 7rem;
+}
+.plant-area{
+    list-style: none;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+    width: max-content;
+    display: grid;
+}
