@@ -1,6 +1,39 @@
-@layer base{
-    :root{
+@layer base {
+    :root {
+        /* Variables of colors */
+        --cls-brown-dark: hsl(28, 52%, 13%);
         --cls-brown: hsl(32, 41%, 37%);
         --clr-primary: hsl(31, 77%, 88%);
+        --cls-white: hsl(0, 0%, 100%);
+        
+
+        /* Letter weights */
+        --fw-bold: 100;
+
+        /* Letter font size */
+        --fs-xs: 0.75rem;
+        /* 12px */
+        --fs-s: 0.875rem;
+        /* 14px */
+        --fs-m: 1rem;
+        /* 16px */
+        --fs-ml: 1.125rem;
+        /* 18px */
+        --fs-l: 1.25rem;
+        /* 20px */
+        --fs-lx: 1.375rem;
+        /* 22px */
+        --fs-xl: 1.5rem;
+        /* 24px */
+        --fs-xxl: 2.5rem;
+        /* 40px */
+        --fs-king: 3rem;
+        /* 48px */
+        --fs-big: 3.75rem;
+        /* 60px */
+        --fs-bigger: 4.5rem;
+        /* 72px */
+        --fs-giant: 6rem;
+        /* 96px */
     }
 }

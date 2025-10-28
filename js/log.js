@@ -55,6 +55,7 @@ app.component('log', {
                     <p>REGISTER NOW</p>
                 </div>
                 <p v-if="currentUser">Usuario actual: {{ currentUser.gmail }}</p>
+                
             </div>
         </div>
 `

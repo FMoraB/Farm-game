@@ -1,18 +1,146 @@
-.principal-color-fondo {
-    background-color: var(--cls-brown);
+/*  style of welcome interface*/
+.title-main {
+    color: var(--cls-white);
+    text-align: center;
+    font-size: var(--fs-giant);
 }
 
-.fondo-fantasma {
+.aligned-main-page {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    height: 100dvh;
+}
+
+.ghost-image {
+    position: relative;
+    content: '';
+    width: 40rem;
+    height: 30rem;
+    margin: 1rem;
+    background: url('../../img/fantasma.svg') no-repeat center/contain;
+    align-content: center;
+}
+
+.text-main-title {
+    position: relative;
+    font-weight: var(--fw-bold);
+}
+
+.buttons {
+    display: grid;
+    justify-items: center;
+    z-index: 1;
+}
+
+.button {
+    background: url('../../img/button.svg') no-repeat center/contain;
+    background-size: cover;
+    border: none;
+    margin: .5rem;
+    height: 4rem;
+    width: 20rem;
+    cursor: pointer;
+}
+
+.big {
+    width: 30rem;
+    height: 5.2rem;
+}
+
+.button-text-welcome {
+    font-size: var(--fs-xxl);
+    color: var(--cls-brown-dark);
+}
+
+.aligned-icons {
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    z-index: 0;
+}
+
+.icon-pumpkin {
+    background: url("../../img/calabaza.svg") no-repeat center/contain;
+    width: 16rem;
+    height: 16rem;
+    margin: 0rem 2rem;
+}
+
+.icon-bag {
+    background: url("../../img/bolsa.svg") no-repeat center/contain;
+    width: 14rem;
+    height: 14rem;
+    margin: 0rem 2rem;
+}
+
+/* .fondo-fantasma {
     content: '';
     width: 40rem;
     height: 40rem;
     margin: 1rem;
     background: url('../../img/fantasma.svg') no-repeat center/contain;
+} */
+
+/* .principal-alineado {
+    justify-items: center;
+} */
+
+
+/* Styles of Settings */
+.content-setting-aligth {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
 }
 
-.principal-alineado {
-    justify-items: center;
+.backgound-settings {
+    display: flex;
+    background: url("../../img/SettingsScreen.svg") no-repeat center/contain;
+    height: 70vh;
+    width: 70vw;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
+
+.align-buttons{
+    display: flex;
+    height: 30vh;
+    width: 60vw;
+    justify-content: space-evenly;
+    flex-direction: row;
+    align-items: center;
+}
+
+.button-music {
+    display: flex;
+    height: 16vh;
+    width: 11vw;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.image-button-settings {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+.final-image-settings{
+    background: url("../../img/LargeButton.svg") no-repeat center/contain;
+    height: 20vh;
+    width: 40vw;
+}
+
+/*  */
 
 .login-section {
     align-items: center;
@@ -26,7 +154,7 @@
     background: url('../../img/fondo-login.svg') no-repeat center/contain;
 }
 
-.ghost{
+.ghost {
     display: flex;
     align-items: center;
     justify-content: center;
