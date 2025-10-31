@@ -1,3 +1,61 @@
+.top-buttons{
+    height: 3rem;
+    width: 3rem;
+}
+
+.btn-no-decoration{
+    padding: 0;
+    background-color: transparent;
+    cursor: pointer;
+    border: none;
+}
+.align-table{
+    display: flex;
+    justify-content: end;
+}
+
+
+.table-img{
+    width: 6rem;
+    height: auto;
+}
+
+.exp-bar{
+    margin-top: 10px;
+    width: 40rem;
+    height: 2rem;
+    border: 5px, solid hsl(0, 0%, 14%);
+    border-radius: 10px;
+    background-color: var(--clr-expBG)
+}
+
+.farmStyle{
+    width: 20rem;
+    height: 20rem;
+}
+
+.icon-decoration{
+    width: 6rem;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 6rem;
+    margin: 1rem 1rem 0rem 1rem;
+    cursor: pointer;
+    background-color: hsl(34, 78%, 91%);
+    /*eae4bb*/
+    border: none;
+    &[data-position="left"]{
+        border-top-left-radius: 15px;
+    }
+    &[data-position="right"]{
+        border-top-right-radius: 15px;
+    }
+}
+
+.icon-style{
+    width: 5rem;
+    height: 5rem;
 /*  style of welcome interface*/
 .buttons {
     display: grid;
