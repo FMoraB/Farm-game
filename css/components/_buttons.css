@@ -1,3 +1,33 @@
+/*  style of welcome interface*/
+.buttons {
+    display: grid;
+    justify-items: center;
+    z-index: 1;
+}
+
+.button {
+    background: url('../../img/button.svg') no-repeat center/contain;
+    background-size: cover;
+    border: none;
+    margin: .5rem;
+    height: var(--btn-hl-welcome);
+    width: var(--btn-wl-welcome);
+    cursor: pointer;
+}
+
+.big {
+    width: var(--btn-wb-welcome);
+    height: var( --btn-hb-welcome);
+}
+
+.button-text-welcome {
+    font-size: var(--fs-xxl);
+    color: var(--cls-brown-dark);
+    justify-items: center;
+    align-items: center;
+}
+
+/*  */
 .user-button{
     padding-block: 0.5rem;
     padding-inline: 3.5rem;

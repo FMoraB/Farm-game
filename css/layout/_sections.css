@@ -14,44 +14,21 @@
 }
 
 .ghost-image {
+    display: flex;
     position: relative;
     content: '';
-    width: 40rem;
-    height: 30rem;
+    width: var(--w-gosth);
+    height: var(--h-gosth);
     margin: 1rem;
-    background: url('../../img/fantasma.svg') no-repeat center/contain;
+    background: url('../../img/fantasma.png') no-repeat center/contain;
     align-content: center;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 .text-main-title {
     position: relative;
     font-weight: var(--fw-bold);
-}
-
-.buttons {
-    display: grid;
-    justify-items: center;
-    z-index: 1;
-}
-
-.button {
-    background: url('../../img/button.svg') no-repeat center/contain;
-    background-size: cover;
-    border: none;
-    margin: .5rem;
-    height: 4rem;
-    width: 20rem;
-    cursor: pointer;
-}
-
-.big {
-    width: 30rem;
-    height: 5.2rem;
-}
-
-.button-text-welcome {
-    font-size: var(--fs-xxl);
-    color: var(--cls-brown-dark);
 }
 
 .aligned-icons {
@@ -65,15 +42,15 @@
 
 .icon-pumpkin {
     background: url("../../img/calabaza.svg") no-repeat center/contain;
-    width: 16rem;
-    height: 16rem;
+    width: var( --icon-w-pumpkin);
+    height: var( --icon-h-pumpkin);
     margin: 0rem 2rem;
 }
 
 .icon-bag {
     background: url("../../img/bolsa.svg") no-repeat center/contain;
-    width: 14rem;
-    height: 14rem;
+    width: var(--icon-w-bag);
+    height: var(--icon-h-bag);
     margin: 0rem 2rem;
 }
 

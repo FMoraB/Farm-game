@@ -5,7 +5,7 @@
         --cls-brown: hsl(32, 41%, 37%);
         --clr-primary: hsl(31, 77%, 88%);
         --cls-white: hsl(0, 0%, 100%);
-        
+
 
         /* Letter weights */
         --fw-bold: 100;
@@ -35,5 +35,72 @@
         /* 72px */
         --fs-giant: 6rem;
         /* 96px */
+
+
+        --w-gosth: 40rem;
+        --h-gosth: 30rem;
+        --btn-hl-welcome: 4rem;
+        --btn-wl-welcome: 20rem;
+        --btn-hb-welcome: 5.2rem;
+        --btn-wb-welcome: 30rem;
+        --icon-w-pumpkin: 16rem;
+        --icon-h-pumpkin: 16rem;
+        --icon-w-bag: 14rem;
+        --icon-h-bag: 14rem;
     }
+
+    @media (width > 1890px) {
+        :root {
+            --fs-giant: 6.5rem;
+            --w-gosth: 50rem;
+            --h-gosth: 40rem;
+            --btn-hl-welcome: 6rem;
+            --btn-wl-welcome: 25rem;
+            --btn-hb-welcome: 6rem;
+            --btn-wb-welcome: 45rem;
+            --fs-xxl: 3rem;
+            --icon-w-pumpkin: 20rem;
+            --icon-h-pumpkin: 20rem;
+            --icon-w-bag: 17rem;
+            --icon-h-bag: 17rem;
+        }
+    }
+
+
+    @media (height < 500px) {
+        :root {
+            --fs-giant: 2.5rem;
+            --w-gosth: 22rem;
+            --h-gosth: 11rem;
+            --btn-hl-welcome: 3rem;
+            --btn-wl-welcome: 10.5rem;
+            --btn-hb-welcome: 3.5rem;
+            --btn-wb-welcome: 20rem;
+            --fs-xxl: 2rem;
+            --icon-w-pumpkin: 10rem;
+            --icon-h-pumpkin: 10rem;
+            --icon-w-bag: 9rem;
+            --icon-h-bag: 9rem;
+        }
+    }
+
+    @media (height < 385px) {
+        :root {
+            --fs-giant: 2.2rem;
+            --w-gosth: 20rem;
+            --h-gosth: 9rem;
+            --btn-hl-welcome: 2.5rem;
+            --btn-wl-welcome: 10rem;
+            --btn-hb-welcome: 3rem;
+            --btn-wb-welcome: 18rem;
+            --fs-xxl: 1.5rem;
+            --icon-w-pumpkin: 8rem;
+            --icon-h-pumpkin: 8rem;
+            --icon-w-bag: 7rem;
+            --icon-h-bag: 7rem;
+        }
+    }
+
+    
+
 }
