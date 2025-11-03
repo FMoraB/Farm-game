@@ -1,12 +1,13 @@
-app.component('week-holder', {
+
+app.component('WeekHolder', {
     props: {
         weekImage: {
             type: String,
-            required: true
+            required: true,
         },
         weekCount: {
             type: Number,
-            required: true
+            required: true,
         },
         money: {
             type: Number,

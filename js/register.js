@@ -1,4 +1,4 @@
-app.component('register', {
+const Register={
     props: {
         users: {
             type: Array,
@@ -45,4 +45,4 @@ app.component('register', {
             </div>
     </div>
 `
-});
+};

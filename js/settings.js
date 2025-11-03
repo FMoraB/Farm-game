@@ -1,4 +1,4 @@
-app.component('settings', {
+const Settings={
     data() {
         return {
             audioSound: null,
@@ -63,4 +63,4 @@ app.component('settings', {
          </div>
         </main>
    `
-});
+};

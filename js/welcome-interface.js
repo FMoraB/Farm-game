@@ -1,32 +1,29 @@
-app.component('welcome-interface', {
-    props: {
-    },
-
+const WelcomeInterface = {
     // Datos que cambian con base a otros datos
     computed: {
 
     },
     // Metodos o acciones
-    mothods: {
+    methods: {
         onPlay() {
             console.log("click play");
+            this.$router.push('/gameScript');
         },
         onSettings() {
-            console.log("click ssettings");
+            this.$router.push('/settings');
         },
         onLogout() {
-            console.log("click log out");
+            this.$router.push('/register');
         }
     },
     // Lo que se le muestra al usuario
     template: /*html*/`
         <div class="color-background aligned-main-page">
-            
             <div  class="ghost-image">
                 <h1 class="text-main-title title-main">WELCOME</h1>
             </div>
             <div class="buttons">
-                <button-welcome-interface class="big" name="Play" :onClick="onPlay"/>
+                <button-welcome-interface class="big" name="Play" :onClick="onPlay" />
                 <button-welcome-interface name="Settings" :onClick="onSettings"/>
                 <button-welcome-interface name="Logout" :onClick="onLogout"/>
             </div>
@@ -34,8 +31,11 @@ app.component('welcome-interface', {
                 <div class="icon-pumpkin"> </div>
                 <div class="icon-bag"> </div>
             </div>  
-            
         </div>
-        
     `
-});
+
+};
+
+
+
+

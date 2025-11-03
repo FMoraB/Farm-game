@@ -12,9 +12,9 @@ app.component('button-settings', {
     computed: {
         isIcon() {
             if (this.icon === "backgroundSound") {
-                return "./img/SoundButton.svg";
+                return config.images.soundButton;
             }else{
-                return "../img/MusicButton.svg";
+                return config.images.musicButton;
             }
         }
     },

@@ -1,4 +1,4 @@
-app.component('log', {
+const Log={
     props: {
         loggedInUser: {
             type: Object,
@@ -59,4 +59,4 @@ app.component('log', {
             </div>
         </div>
 `
-});
+};
