@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 538.2 696.15">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #4c2e18;
+      }
+
+      .cls-2 {
+        fill: #866238;
+      }
+
+      .cls-3 {
+        fill: #b69277;
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="284.79" y1="26.03" x2="284.79" y2="639.24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d1b18f"/>
+      <stop offset=".71" stop-color="#cfaf8d"/>
+      <stop offset=".97" stop-color="#c9a889"/>
+      <stop offset="1" stop-color="#c8a789"/>
+    </linearGradient>
+  </defs>
+  <rect class="cls-1" x="70.05" y="24.93" width="468.15" height="671.23" rx="8.27" ry="8.27"/>
+  <rect class="cls-4" x="50.72" width="468.15" height="671.23" rx="8.27" ry="8.27"/>
+  <polygon class="cls-1" points="527.76 91.06 389.02 96.14 494.42 110.87 473.43 129.78 529.24 298.87 527.76 91.06"/>
+  <polygon class="cls-2" points="0 448.26 129.02 467.91 32.4 473.95 86.84 532.13 2.3 583.6 0 448.26"/>
+  <polygon class="cls-3" points="200.4 644.25 509.78 644.25 297.72 649.43 148.67 644.25 200.4 644.25"/>
+  <polygon class="cls-3" points="89.55 55.06 239.34 55.06 136.67 64.28 64.51 55.06 89.55 55.06"/>
+</svg>
