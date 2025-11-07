@@ -1,4 +1,5 @@
 const Register={
+    
     props: {
         users: {
             type: Array,

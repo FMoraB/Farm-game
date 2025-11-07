@@ -15,6 +15,14 @@
  * const mountedApp = app.mount('#app');
  */
 const GameScript = {
+    components: {
+        'settings': Settings
+    },
+    data() {
+        return {
+            showSettings: false
+        };
+    },
     props: {
         crops: {
             type: Array,
@@ -37,7 +45,12 @@ const GameScript = {
 
     },
     methods: {
-
+        openSettings() {
+            this.showSettings = true;
+        },
+        closeSettings() {
+            this.showSettings = false;
+        }
     },
     template: `
          <section>
@@ -47,7 +60,7 @@ const GameScript = {
                     <experience-bar :total-exp="totalExp"></experience-bar>
                     <div class="button-container">
                         <exit-game :exit-image="config.images.exitImage"></exit-game>
-                        <settings-game :settings-image="config.images.settingsImage"></settings-game>
+                        <settings-game :settings-image="config.images.settingsImage" :openSettings="openSettings" />
                     </div>
                 </div>
                 <!--Section with the elements from the middle-->
@@ -67,9 +80,15 @@ const GameScript = {
                         <tools :tools-icon="config.images.toolsIcon"></tools>
                     </div>
                 </section>
-
+                
 
             </div>
         </section>
-    `
+        <div class="modal-overlay" v-if="showSettings" @click.self="closeSettings">
+            <div >
+                <settings/>
+                <button class="close-button" @click="closeSettings">cerrar</button>
+            </div>
+        </div>
+    ` 
 }
