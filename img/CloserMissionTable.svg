@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360.44 985.54">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #775e43;
+      }
+
+      .cls-2 {
+        fill: #9b8062;
+      }
+
+      .cls-3 {
+        fill: #443326;
+      }
+    </style>
+  </defs>
+  <g id="Store">
+    <g>
+      <rect class="cls-3" x="938.53" y="775.1" width="276.24" height="210.44"/>
+      <rect class="cls-3" x="110.96" y="775.1" width="276.24" height="210.44"/>
+    </g>
+    <g id="Table">
+      <rect class="cls-1" width="1360.44" height="923.51" rx="61.28" ry="61.28"/>
+      <rect class="cls-2" x="43.76" y="39.31" width="1264.45" height="844.9" rx="61.28" ry="61.28"/>
+    </g>
+  </g>
+</svg>

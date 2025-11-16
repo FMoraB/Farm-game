@@ -16,18 +16,17 @@
  */
 const GameScript = {
     components: {
-        'settings': Settings
+        'settings': Settings,
+        config: config
     },
     data() {
         return {
-            showSettings: false
+            showSettings: false,
+            showTable: false,
+            crops: []
         };
     },
     props: {
-        crops: {
-            type: Array,
-            default: () => []
-        },
         money: {
             type: Number,
             default: 0
@@ -50,9 +49,18 @@ const GameScript = {
         },
         closeSettings() {
             this.showSettings = false;
+        },
+        openTable() {
+            this.showTable = true;
+        },
+        closeTable() {
+            this.showTable = false;
+        },
+        cambioImg() {
+            console.log("click in seeds");
         }
     },
-    template: `
+    template: /*html*/`
          <section>
             <div class="gameBackground">
                 <div class="top-options">
@@ -65,30 +73,38 @@ const GameScript = {
                 </div>
                 <!--Section with the elements from the middle-->
               <section class="middle-section">
-                    <plant-area :seed-bed="config.images.seedBed" :crops="crops"></plant-area>
+                    <plant-area  :seed-bed="config.images.seedBed" :crops="crops" @click="cambioImg"></plant-area>
                     <div>
                         <inventory :inventory-image="config.images.inventoryImage"></inventory>
-                        <missions :mission-table="config.images.missionTable"></missions>
+                        <button class='btn-no-decoration' @click="openTable">
+                            <img v-bind:src="config.images.missionTable" alt="Missions Table button" class='table-img'>
+                        </button>
+                     
                     </div>
-
-                    <plant-area :seed-bed="config.images.seedBed" :crops="crops"></plant-area>
+                     
+                    <plant-area :seed-bed="config.images.seedBed" :crops="crops"  @click="cambioImg"></plant-area>
                 </section>
                 <section>
                     <div class="actions-container">
                         <store :store-icon="config.images.storeIcon"></store>
-                        <seeds :seed-icon="config.images.seedIcon"></seeds>
+                        <seeds :seed-icon="config.images.seedIcon" ></seeds>
                         <tools :tools-icon="config.images.toolsIcon"></tools>
                     </div>
                 </section>
-                
-
             </div>
         </section>
-        <div class="modal-overlay" v-if="showSettings" @click.self="closeSettings">
+        <div class="modal-overlay" v-show="showSettings ">
             <div >
-                <settings/>
+                <settings ></settings>
                 <button class="close-button" @click="closeSettings">cerrar</button>
             </div>
         </div>
-    ` 
+        <div class="modal-overlay" v-if="showTable">
+            <div>
+                <missions></missions>
+                <button class="close-button" @click="closeTable">cerrar</button>
+            </div>
+        </div>
+
+    `
 }

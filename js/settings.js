@@ -24,9 +24,11 @@ const Settings={
                     console.error("Error, no se reprodujo correctamente el sonido:", error)
                 }
                 this.stateSound = false;
+                console.log("cambia a"+this.stateSound);
             } else {
                 this.audioSound.pause()
                 this.stateSound = true;
+                this.audioSound=null;
                 console.log("Sonido detenida")
             }
         },
@@ -48,6 +50,7 @@ const Settings={
             } else {
                 this.audioMusic.pause()
                 this.stateMusic = true;
+                this.audioMusic=null;
                 console.log("Música detenida")
             }
         }

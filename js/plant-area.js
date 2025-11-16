@@ -1,8 +1,12 @@
 app.component('plant-area', {
+    components:{
+        config:config
+    },
     props: {
         seedBed: {
             type: String,
-            required: true
+            required: true,
+            
         },
         crops:{
             type: Array,
