@@ -42,8 +42,8 @@
 
 .icon-pumpkin {
     background: url("../../img/calabaza.svg") no-repeat center/contain;
-    width: var( --icon-w-pumpkin);
-    height: var( --icon-h-pumpkin);
+    width: var(--icon-w-pumpkin);
+    height: var(--icon-h-pumpkin);
     margin: 0rem 2rem;
 }
 
@@ -53,19 +53,6 @@
     height: var(--icon-h-bag);
     margin: 0rem 2rem;
 }
-
-/* .fondo-fantasma {
-    content: '';
-    width: 40rem;
-    height: 40rem;
-    margin: 1rem;
-    background: url('../../img/fantasma.svg') no-repeat center/contain;
-} */
-
-/* .principal-alineado {
-    justify-items: center;
-} */
-
 
 /* Styles of Settings */
 .content-setting-aligth {
@@ -86,7 +73,7 @@
     justify-content: center;
 }
 
-.align-buttons{
+.align-buttons {
     display: flex;
     height: 30vh;
     width: 60vw;
@@ -111,7 +98,8 @@
     object-fit: contain;
     display: block;
 }
-.final-image-settings{
+
+.final-image-settings {
     background: url("../../img/LargeButton.svg") no-repeat center/contain;
     height: 20vh;
     width: 40vw;
@@ -153,33 +141,33 @@
     justify-items: center;
 }
 
-.container-size{
+.container-size {
     width: 100vw;
     height: 100vh;
-    object-fit: cover; 
-    display: block;    
+    object-fit: cover;
+    display: block;
     max-width: none;
     max-height: none;
     overflow: hidden;
 }
 
-.gameBackground{
+.gameBackground {
     /* display: grid; */
     background: url("../../img/mainBackground.svg") no-repeat center/cover;
     width: 100vw;
     height: 100vh;
-    object-fit: cover;  
+    object-fit: cover;
     max-width: none;
     max-height: none;
 }
 
-.middle-section{
+.middle-section {
     display: flex;
     justify-content: space-around;
     align-items: center;
 }
 
-.actions-container{
+.actions-container {
     display: flex;
     position: absolute;
     bottom: 0;
@@ -191,7 +179,31 @@
     height: max-content;
     border-top-left-radius: 15px;
     border-top-right-radius: 15px;
-    
+
 }
 
 
+/* missionTable */
+.content-table {
+    content: '';
+    position: relative;
+    background: url("../../img/CloserMissionTable.svg") no-repeat center/contain;
+    width: 100vw;
+    height: 100vh;
+    background-color: hsla(0, 0%, 0%, 0.39);
+   justify-items: center;
+    align-content: center;
+    align-items: center;
+}
+
+
+.cards-table {
+    height: 70vh;
+    width: 70vw;
+    display: flex;
+    flex-direction: row;
+    gap: .5rem;
+    flex-wrap: wrap;
+    align-content: space-around;
+    justify-content: center;
+}

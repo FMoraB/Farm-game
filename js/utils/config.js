@@ -8,6 +8,7 @@ const config = {
         exitImage: '../img/exitIcon.svg',
         settingsImage: '../img/settingsIcon.svg',
         seedBed: '../img/seedBed.svg',
+        carrotSeedbed:'../img/carrotSeedBed.webp',
         inventoryImage: '../img/IMG_1969.jpg',
         storeIcon: '../img/storeIcon.svg',
         seedIcon: '../img/seedIcon.svg',
